@@ -1,5 +1,8 @@
 # Tempest Dashboard
 
+<!-- FB Changed (20261218): added a note that the user guide moved to GitHub Pages. -->
+> The user guide is now at [tempestdashboard.thenerdgroup.net](https://tempestdashboard.thenerdgroup.net/). This wiki is kept for old links.
+
 Tempest Dashboard is a weather dashboard for your own WeatherFlow Tempest weather station. It shows live and recent station data, the forecast, radar, satellite pictures, weather alerts, tropical storms and air quality on one screen. It runs on Windows, Linux, Raspberry Pi and Android.
 
 ![Tempest Dashboard main page](images/dashboard-main.png)
